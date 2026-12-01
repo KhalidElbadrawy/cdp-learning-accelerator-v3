@@ -49,7 +49,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CDP Learning Accelerator Demo</title>
+<title>CDP Learning Accelerator V3</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <!-- Built by tools/build.mjs from js/ and css/. Edit the source files, then rebuild. -->
 <style>

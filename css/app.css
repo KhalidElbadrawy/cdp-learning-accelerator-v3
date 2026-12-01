@@ -49,6 +49,7 @@ p { margin: 0; }
 .brand { display: flex; flex-direction: column; gap: 10px; }
 .brand-name { font-size: 24px; font-weight: 300; font-style: italic; line-height: 1.1; letter-spacing: -.02em; background: none; border: 0; padding: 0; text-align: left; color: #fff; }
 .brand-name b { font-weight: 600; }
+.version-tag { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; line-height: 1; padding: 5px 10px; border-radius: 999px; color: #66BEFF; background: rgba(0,149,255,.14); border: 1px solid rgba(102,190,255,.45); }
 /* Brand arrow: the trend line draws itself, the arrowhead follows, then every few seconds the
    arrow nudges up and to the right with a soft glow. --bm-t keeps it in step across redraws. */
 .brand-mark { overflow: visible; }
