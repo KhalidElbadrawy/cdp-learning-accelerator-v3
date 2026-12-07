@@ -11,5 +11,7 @@ services:
     startCommand: node server.mjs
     healthCheckPath: /api/rafeeq/status
     envVars:
+      # Rafeeq's AI model. This copy uses Claude; to use another OpenAI-compatible model instead,
+      # set AI_PROVIDER=openai, AI_BASE_URL, AI_API_KEY and AI_MODEL (docs/AI-INTEGRATION.md).
       - key: ANTHROPIC_API_KEY
         sync: false   # Render asks for the value when you apply the blueprint

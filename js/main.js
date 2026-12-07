@@ -122,6 +122,6 @@ root.addEventListener('keydown', e => {
 });
 
 render();
-// Rafeeq appears only where Claude can be reached (not in a downloaded copy).
+// Rafeeq appears only where an AI model can be reached (not in a downloaded copy).
 rafiqAvailable().then(on => { if (on) { state.rafiq = { ...state.rafiq, on: true }; render(); } });
 createRepository().then(boot).catch(() => { state.ready = true; render(); });

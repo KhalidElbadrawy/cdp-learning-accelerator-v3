@@ -1,5 +1,6 @@
-// Talks to Claude for Rafeeq. On a hosted copy (server.mjs, e.g. on Render) it uses the Anthropic API
-// through the server's /api/rafeeq endpoints, so the API key never reaches the browser. When the
+// Talks to Rafeeq's AI model. On a hosted copy (server.mjs, on Render or an organisation's servers) it
+// goes through the server's /api/rafeeq endpoints, which reach whichever model the server is set up
+// for (server/ai.mjs), so the API key never reaches the browser. When the
 // page has no such server (the claude.ai artifact), it falls back to the claude.ai `sample`
 // capability. With neither, Rafeeq is simply hidden.
 import { capability } from './platform.js';
@@ -38,7 +39,7 @@ const MESSAGES = {
   invalid_json: 'Rafeeq\'s answer could not be read. Please try again.',
   refused: 'Rafeeq could not help with that request. Try rewording it.',
   not_configured: 'Rafeeq is not set up on this server yet.',
-  server_key: 'Rafeeq\'s connection to Claude is not working. Ask the person who runs this tool to check the API key.',
+  server_key: 'Rafeeq\'s connection to its AI model is not working. Ask the person who runs this tool to run the AI connection check.',
   too_large: 'This initiative is too large for Rafeeq to read in one go.'
 };
 function fail(code) {

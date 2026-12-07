@@ -8,7 +8,7 @@ export const state = {
   ready: false, repo: null, repoKind: 'local',
   inits: [], activeId: null, draft: null,
   screen: 'dash', hist: [], ui: {}, toast: null, saving: false, saveError: null,
-  // Rafeeq (AI assistant): on only when Claude is reachable here; results and chat are never saved.
+  // Rafeeq (AI assistant): on only when an AI model is reachable here; results and chat are never saved.
   rafiq: { on: false, results: {}, chat: [], open: false, busy: false, draft: '', partial: '', chatError: null }
 };
 
